@@ -6,5 +6,5 @@
 * [News and Updates][news_updates]
 
 [home]: https://github.com/durhambikecoop/freehub/wiki/Home
-[deployment]: https://github.com/durhambikecoop/freehub/wiki/Technical-documentation
-[user_guide]: https://github.com/durhambikecoop/freehub/wiki/User-manual
+[deployment]: https://github.com/durhambikecoop/freehub/wiki/Deployment
+[user_guide]: https://github.com/durhambikecoop/freehub/wiki/User-Guide
