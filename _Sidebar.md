@@ -2,7 +2,7 @@
 * [Home][home]
 * [Deployment][deployment]
 * [User Guide][user_guide]
-* [Developer Guide][developer_manual]
+* [Developer Guide][developer_guide]
 * [News and Updates][news_updates]
 
 [home]: https://github.com/durhambikecoop/freehub/wiki/Home
