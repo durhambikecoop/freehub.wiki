@@ -5,8 +5,8 @@
 * [Developer Guide][developer_guide]
 * [News and Updates][news_updates]
 
-[intro]: https://github.com/durhambikecoop/freehub/wiki/Introduction
-[deployment]: https://github.com/durhambikecoop/freehub/wiki/Deployment
-[user_guide]: https://github.com/durhambikecoop/freehub/wiki/User-Guide
-[developer_guide]: https://github.com/durhambikecoop/freehub/wiki/Developer-Guide
-[news_updates]: https://github.com/durhambikecoop/freehub/wiki/News-and-Updates
+[intro]: Introduction
+[deployment]: Deployment
+[user_guide]: User-Guide
+[developer_guide]: Developer-Guide
+[news_updates]: News-and-Updates
